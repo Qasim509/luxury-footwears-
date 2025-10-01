@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Luxury Footwears - Order</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+  <style>
+    * {
+      margin: 0; padding: 0; box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+    body {
+      background-color: #fff;
+      color: #4b2e1d;
+    }
+    header {
+      background-color: #d4af37;
+      padding: 20px;
+      text-align: center;
+    }
+    header h1 {
+      color: #fff;
+      font-size: 2.5em;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      background-color: #fff;
+      padding: 10px 0;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #4b2e1d;
+      font-weight: 600;
+    }
+    nav a:hover {
+      color: #d4af37;
+    }
+    section {
+      padding: 50px 20px;
+      max-width: 600px;
+      margin: auto;
+      background-color: #f9f4ef;
+      border-radius: 12px;
+    }
+    h2 {
+      text-align: center;
+      color: #4b2e1d;
+      margin-bottom: 30px;
+      font-size: 2em;
+    }
+    form {
+      display: flex;
+      flex-direction: column;
+    }
+    label {
+      margin-bottom: 8px;
+      font-weight: 600;
+      color: #4b2e1d;
+    }
+    input, select, textarea {
+      padding: 10px;
+      margin-bottom: 20px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 1em;
+      resize: vertical;
+    }
+    button {
+      background-color: #4b2e1d;
+      color: white;
+      padding: 12px 20px;
+      border: none;
+      border-radius: 8px;
+      font-size: 1em;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+    button:hover {
+      background-color: #d4af37;
+      color: #4b2e1d;
+    }
+    footer {
+      background-color: #4b2e1d;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+    
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Luxury Footwears</h1>
+    <p>Tradition Meets Elegance</p>
+  </header>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="product.html">Products</a>
+    <a href="order.html">Order</a>
+    <a href="contact.html">Contact</a>
+    <a href="about.html">About</a>
+  </nav>
+
+  <section>
+    <h2>Place Your Order</h2>
+    <form id="orderForm">
+  <label for="name">Full Name</label>
+  <input type="text" id="name" name="name" required />
+
+  <label for="phone">Phone Number</label>
+  <input type="tel" id="phone" name="phone" required />
+
+  <label for="product">Select Product</label>
+  <select id="product" name="product" required>
+    <option value="">-- Select --</option>
+    <option value="Men's and Kids Blue Peshawari Chappal">Men's and Kids Blue Peshawari Chappal</option>
+    <option value="Men's and Kids Brown Chappal">Men's and Kids Brown Chappal</option>
+    <option value="Men's and Kids Brown Sandal">Men's and Kids Brown Sandal</option>
+    <option value="Men's and Kids Brown Narozi">Men's and Kids Brown Narozi</option>
+    <option value="Men's and Kids Mustard Peshawari Chappal">Men's and Kids Mustard Peshawari Chappal</option>
+    <option value="Men's and Kids Black Chappal">Men's and Kids Black Chappal</option>
+    <option value="Men's and Kids Black Sandal">Men's and Kids Black Sandal</option>
+    <option value="Men's and Kids Black Narozi">Men's and Kids Black Narozi</option>
+    <option value="Men's and Kids Black Peshawari">Men's and Kids Black Peshawari</option>
+  </select>
+
+  <label for="address">Shipping Address</label>
+  <textarea id="address" name="address" rows="3" required></textarea>
+
+  <button type="submit">Submit Order</button>
+</form>
+
+<script>
+  document.getElementById("orderForm").addEventListener("submit", function (e) {
+    e.preventDefault();
+
+    let name = document.getElementById("name").value;
+    let phone = document.getElementById("phone").value;
+    let product = document.getElementById("product").value;
+    let address = document.getElementById("address").value;
+
+    let message = `🛒 *New Order*%0A
+👤 Name: ${name}%0A
+📞 Customer Phone: ${phone}%0A
+🥿 Product: ${product}%0A
+🏠 Address: ${address}`;
+
+    // ✅ Aapka WhatsApp number
+    let whatsappNumber = "923703149049";
+
+    let url = `https://wa.me/${whatsappNumber}?text=${message}`;
+    window.open(url, "_blank");
+  });
+</script>
+
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Luxury Footwears. All rights reserved.</p>
+  </footer>
+</body>
+</html>

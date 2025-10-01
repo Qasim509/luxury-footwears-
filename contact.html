@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Luxury Footwears - Contact</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+  <style>
+    * {
+      margin: 0; padding: 0; box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+    body {
+      background-color: #fff;
+      color: #4b2e1d;
+    }
+    header {
+      background-color: #d4af37;
+      padding: 20px;
+      text-align: center;
+    }
+    header h1 {
+      color: #fff;
+      font-size: 2.5em;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      background-color: #fff;
+      padding: 10px 0;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #4b2e1d;
+      font-weight: 600;
+    }
+    nav a:hover {
+      color: #d4af37;
+    }
+    section {
+      padding: 50px 20px;
+      max-width: 600px;
+      margin: auto;
+      background-color: #f9f4ef;
+      border-radius: 12px;
+      text-align: left;
+    }
+    h2 {
+      text-align: center;
+      color: #4b2e1d;
+      margin-bottom: 30px;
+      font-size: 2em;
+    }
+    form {
+      display: flex;
+      flex-direction: column;
+    }
+    label {
+      margin-bottom: 8px;
+      font-weight: 600;
+      color: #4b2e1d;
+    }
+    input, textarea {
+      padding: 10px;
+      margin-bottom: 20px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 1em;
+      resize: vertical;
+    }
+    button {
+      background-color: #4b2e1d;
+      color: white;
+      padding: 12px 20px;
+      border: none;
+      border-radius: 8px;
+      font-size: 1em;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+    button:hover {
+      background-color: #d4af37;
+      color: #4b2e1d;
+    }
+    .contact-info {
+      margin-top: 30px;
+      font-size: 1em;
+      color: #4b2e1d;
+      text-align: center;
+    }
+    footer {
+      background-color: #4b2e1d;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Luxury Footwears</h1>
+    <p>Tradition Meets Elegance</p>
+  </header>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="products.html">Products</a>
+    <a href="order.html">Order</a>
+    <a href="contact.html">Contact</a>
+    <a href="about.html">About</a>
+  </nav>
+
+  <section>
+    <h2>Contact Us</h2>
+    <form>
+      <label for="fullname">Full Name</label>
+      <input type="text" id="fullname" name="fullname" required />
+
+      <label for="email">Email Address</label>
+      <input type="email" id="email" name="email" required />
+
+      <label for="message">Your Message</label>
+      <textarea id="message" name="message" rows="4" required></textarea>
+
+      <button type="submit">Send Message</button>
+    </form>
+
+    <div class="contact-info">
+      <p><strong>Email:</strong> support@luxuryfootwears.com</p>
+      <p><strong>Phone:</strong> +92 370 314 9049</p>
+      <p><strong>Location:</strong> Hyderabad, Pakistan</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Luxury Footwears. All rights reserved.</p>
+  </footer>
+</body>
+</html>
